@@ -4,7 +4,7 @@ project:
   title: "Not a computer" # Project title
   author: "Joel" # Your name
   discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "not a computering" # One line description of what your project does
+  description: "The 4-bit brain of a very loud, drum-hitting relay computer (Barely computing)" # One line description of what your project does
   language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
 
@@ -20,9 +20,9 @@ pinout:
   ui[2]: "source select bit 3 (0 SUM, 1 AND, 2 XOR, 3 OR, 4 STATUS, 5 TAPE, 6 A, 7 B)"
   ui[3]: "destination select 1"
   ui[4]: "destination select 2 (sel1,sel2: 00 A, 10 PORT, 01 B, 11 SPECIAL)"
-  ui[5]: "checkpoint flag (STATUS bit 4)"
-  ui[6]: "tape read bit 1"
-  ui[7]: "tape read bit 2"
+  ui[5]: "checkpoint hole from the program reel (STATUS bit 2)"
+  ui[6]: ""
+  ui[7]: ""
  
   # Outputs
   uo[0]: "PORT bit 1 (output flag 1 up/down)"
@@ -35,14 +35,14 @@ pinout:
   uo[7]: "SPECIAL: Reverse program reel to last checkpoint"
  
   # Bidirectional pins
-  uio[0]: "tape read bit 3 (input)"
-  uio[1]: "tape read bit 4 (input)"
-  uio[2]: "B bit 1 (tape write data, output)"
-  uio[3]: "B bit 2 (tape write data, output)"
-  uio[4]: "B bit 3 (tape write data, output)"
-  uio[5]: "B bit 4 (tape write data, output)"
-  uio[6]: "carry flag (output)"
-  uio[7]: "A equals zero flag (output)"
+  uio[0]: "tape read bit 1 (input)"
+  uio[1]: "tape read bit 2 (input)"
+  uio[2]: "tape read bit 3 (input)"
+  uio[3]: "tape read bit 4 (input)"
+  uio[4]: "B bit 1 (tape write data, output)"
+  uio[5]: "B bit 2 (tape write data, output)"
+  uio[6]: "B bit 3 (tape write data, output)"
+  uio[7]: "B bit 4 (tape write data, output)"
 
 # Do not change!
 yaml_version: 6
